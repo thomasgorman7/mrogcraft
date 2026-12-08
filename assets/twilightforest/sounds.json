@@ -1,0 +1,12 @@
+{
+  "entity.twilightforest.snow_queen.death": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "twilightforest:mob/snow_queen/elsa_death",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.twilightforest.entity.snow_queen.death"
+  }
+}

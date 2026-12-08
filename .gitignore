@@ -1,0 +1,12 @@
+# Working files that are not part of the resource pack
+new paintings/
+_original_flowers_backup/
+/sounds/
+
+# OS junk
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Build output
+*.zip
